@@ -14,7 +14,7 @@ LABEL \
 	org.opencontainers.image.url="https://github.com/crashvb/rsnapshot-docker"
 
 # Install packages, download files ...
-RUN docker-apt openssh-client rsnapshot
+RUN docker-apt logrotate openssh-client rsnapshot
 
 # Configure: rsnapshot
 ENV \
